@@ -1,0 +1,303 @@
+[
+  {
+    "acronym": "AMC",
+    "expansion": "Annual Maintenance Contract",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "AoN",
+    "expansion": "Acceptance of Necessity",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "ATP",
+    "expansion": "Acceptance Test Procedure",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "CAMC",
+    "expansion": "Comprehensive Annual Maintenance Contract",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "CKD",
+    "expansion": "Completely Knocked Down",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "CNC",
+    "expansion": "Contract Negotiation Committee",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DAC",
+    "expansion": "Defence Acquisition Council",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DGAQA",
+    "expansion": "Director General of Aeronautical Quality Assurance",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DGNAI",
+    "expansion": "Director General Naval Armament Inspectorate",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DGQA",
+    "expansion": "Director General of Quality Assurance",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DPB",
+    "expansion": "Defence Procurement Board",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DAP",
+    "expansion": "Defence Acquisition Procedure",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "DRDO",
+    "expansion": "Defence Research and Development Organisation",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "EMC",
+    "expansion": "Electro Magnetic Compatibility",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "EMI",
+    "expansion": "Electro Magnetic Interference",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "EPP",
+    "expansion": "Enhanced Performance Parameters",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "ESP",
+    "expansion": "Engineering Support Package",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "FET",
+    "expansion": "Field Evaluation Trials",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "GoI",
+    "expansion": "Government of India",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "IC",
+    "expansion": "Indigenous Content",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "ICG",
+    "expansion": "Indian Coast Guard",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "IDDM",
+    "expansion": "Indigenously Designed & Developed Manufactured",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "IM",
+    "expansion": "Indigenously Manufactured",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "IP",
+    "expansion": "Integrity Pact",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "IPBG",
+    "expansion": "Integrity Pact Bank Guarantee",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "LRU",
+    "expansion": "Line Replaceable Unit",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "MET",
+    "expansion": "Maintainability Evaluation Trial",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 334,
+    "printed_page": 319
+  },
+  {
+    "acronym": "MoD",
+    "expansion": "Ministry of Defence",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "MRLS",
+    "expansion": "Manufacturer Recommended List of Spares",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "M-ToT",
+    "expansion": "Maintenance Transfer of Technology",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "NCNC",
+    "expansion": "No Cost No Commitment",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "OEM",
+    "expansion": "Original Equipment Manufacturer",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "OTE",
+    "expansion": "Open Tender Enquiry",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "PA",
+    "expansion": "Production Agency",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "PCIP",
+    "expansion": "Pre Contract Integrity Pact",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "QA",
+    "expansion": "Quality Assurance",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "RFP",
+    "expansion": "Request for Proposal",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "SPB",
+    "expansion": "Services Procurement Board",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "SHQ",
+    "expansion": "Service Headquarters",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "SKD",
+    "expansion": "Semi Knocked Down",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "SRU",
+    "expansion": "Shop Replaceable Unit",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "TEC",
+    "expansion": "Technical Evaluation Committee",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  },
+  {
+    "acronym": "ToT",
+    "expansion": "Transfer of Technology",
+    "source": "DAP 2020, Appendix T",
+    "pdf_page": 335,
+    "printed_page": 320
+  }
+]

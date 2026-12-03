@@ -1,0 +1,39 @@
+# Evaluation Summary
+
+## Acronym Expansion
+
+| Model | Exact Match |
+|---|---:|
+| Base Qwen2.5-1.5B-Instruct | 0/9 |
+| QLoRA fine-tuned model | 1/9 |
+
+The validation set contains only nine acronyms. These results do not establish general improvement.
+
+## Glossary Retrieval
+
+- Correct retrieval: 110/110
+- Scope: Closed-set testing of 43 glossary entries and synthetic unknown strings.
+- This is not a measure of general language-model accuracy.
+
+## Summarization
+
+Two preliminary summarization examples were evaluated. The results were:
+
+| Passage | Output words | ROUGE-1 F1 | ROUGE-2 F1 | ROUGE-L F1 |
+|---|---:|---:|---:|---:|
+| DAP 2020 Chapter I | 91 | 0.5200 | 0.2121 | 0.3300 |
+| OCPP Chapter X | 155 | 0.4436 | 0.1439 | 0.2857 |
+
+The second output exceeded the 120-word target. Only two examples were evaluated, so these results are preliminary.
+
+## Outstanding Evaluation
+
+- 7B–14B open instruct baseline not evaluated.
+- Complete 100-item test set not yet established.
+- Full contamination audit not completed.
+- Hallucination rate not calculated.
+- Complete safety evaluation requirements remain outstanding.
+
+## Interpretation
+
+The current results demonstrate a working prototype and limited pilot experiments. They do not establish production readiness or broad generalization.

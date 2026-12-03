@@ -1,0 +1,39 @@
+{
+  "project": "Offline Defence Assistant",
+  "version": "1.0",
+  "created": "2026-12-03",
+  "platform_target": "Windows 10/11 x64",
+  "base_model": "Qwen2.5-1.5B-Instruct",
+  "base_model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "adapter": "Epoch 2 LoRA adapter",
+  "merged_model_format": "GGUF",
+  "quantization": "Q4_K_M",
+  "files": {
+    "application": "app.py",
+    "launcher": "Start_Defence_Assistant.bat",
+    "model": "Models/Qwen2.5-1.5B-Defence-Q4_K_M-v1.gguf",
+    "glossary": "Knowledge/DAP2020_Glossary_43_v1.json",
+    "windows_runtime": "Windows_Runtime/bin/",
+    "readme": "README_Windows_Offline_v1.md",
+    "model_card": "MODEL_CARD_v1.md"
+  },
+  "glossary_entries": 43,
+  "evaluation_notes": {
+    "retrieval_closed_set": "110/110; not a general language understanding score",
+    "finetuned_validation": "1/9 exact matches",
+    "base_validation": "0/9 exact matches",
+    "hallucination_risk": "Known; verify AI-generated claims"
+  },
+  "verification": {
+    "kaggle_configuration_audit": "PASS",
+    "windows_disconnected_execution": "NOT YET TESTED"
+  },
+  "source": {
+    "name": "Defence Acquisition Procedure 2020",
+    "section": "Appendix T",
+    "pdf_pages": "334-335",
+    "printed_pages": "319-320",
+    "official_url": "https://www.ddpmod.gov.in/sites/default/files/2024-02/dap-2020-11-nov-21_0_0.pdf",
+    "reuse_terms": "Not independently confirmed; review source terms before redistribution"
+  }
+}
